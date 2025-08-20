@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lector EPUB</title>
+    <link rel="stylesheet" href="/assets/css/footer.css">
+    <link rel="stylesheet" href="/assets/css/nav.css">
+    <link rel="stylesheet" href="/assets/css/read.css">
+    <link rel="stylesheet" href="/assets/css/spinner.css">
+    <link rel="stylesheet" href="/assets/css/modal.css">
+    <link rel="stylesheet" href="/assets/css/sidebar.css">
+    <script src="/assets/scripts/nav.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.1.5/jszip.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/epubjs/dist/epub.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-bold-straight/css/uicons-bold-straight.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link rel="icon" href="/assets/resources/logo.png" />
+    <script src="/assets/scripts/sesion.js" defer></script>
+    <script src="/assets/scripts/loadEpub.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="menu">
+            <img src="/assets/resources/logo2.png" alt="Logo">
+    
+            <!-- Botón hamburguesa -->
+            <button class="hamburger" aria-label="Menú móvil">☰</button>
+    
+            <nav>
+                <ul id="enlaces">
+                    <li><a href="/index.html">Inicio</a></li>
+                    <li><a href="/assets/page/catalogo.html">Bibloteca</a></li>
+                    <li><a href="/assets/page/login.html" id="sesion"></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="contenedor">
+        <input type="checkbox" id="check">
+        <label for="check">
+            <i class="fas fa-bars" id="btn"></i>
+            <i class="fas fa-times" id="cancel"></i>
+        </label>
+        <div class="sidebar">
+            <header><h2>Tabla de contenidos</h2></header>
+            <ul>
+                
+            </ul>
+        </div>
+
+
+        <div class="controls">
+            <button class="options"> <i class="fi fi-sr-settings"></i> </button>
+            <button class="prev">Anterior</button>
+            <button class="next">Siguiente</button>
+            <button class="darkMode"> <i class="fi fi-bs-moon-stars"></i> </button>
+
+
+
+        </div>
+
+        
+        <div id="loadingModal" class="modal" style="display:none;">
+            <div class="modal-content">
+              <div class="spinner"></div>
+            </div>
+          </div>
+        <div id="area"></div>
+        <div class="controls">
+            <button class="prev">Anterior</button>
+            <button class="next">Siguiente</button>
+        </div>
+
+    </div>
+
+
+    <footer>
+        <div class="pie">
+            <div class="columna">
+                <img src="/assets/resources/logo2.png" alt="">
+            </div>
+            <div class="columna">
+                <h1>Legal</h1>
+                <h3>Proteccion de datos</h3>
+                <h3>Politica de cookies</h3>
+                <h3>Terminos y condiciones</h3>
+            </div>
+        </div>
+
+
+        <h3 class="derechos">Derechos Reservados Alegre Leandro</h3>
+    </footer>
+
+    <div class="area2"></div>
+</body>
+
+</html>

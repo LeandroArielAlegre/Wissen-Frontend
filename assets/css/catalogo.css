@@ -1,0 +1,54 @@
+*{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+h3{
+    color: white;
+}
+h2{
+    color: white;
+}
+h1{
+    font-size: 2em;
+    color: #ffffff;
+    margin-bottom: 10px;
+    text-shadow: 2px 4px 4px rgba(0, 0, 0, 0.3);
+}
+
+.contenedor{
+    background-image: url(/assets/resources/img4.png); /* poné la ruta correcta */
+    background-position: center;
+    background-color: rgb(150, 67, 228);
+    min-height: 100vh;
+    text-align: center;
+    padding: 35px;
+    background-size: 1200px;
+    background-repeat: repeat;
+    
+}
+
+article{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    padding: 20px;
+}
+.libros{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 45px;
+    border-radius: 30px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3); /* Sombra suave */
+}
+.librosValorados{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    border-radius: 30px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3); /* Sombra suave */
+    padding: 45px;
+}

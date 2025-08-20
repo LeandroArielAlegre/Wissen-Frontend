@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La bibloteca de Wissen</title>
+    <link rel="stylesheet" href="/assets/css/nav.css">
+    <link rel="stylesheet" href="/assets/css/footer.css">
+    <link rel="stylesheet" href="/assets/css/card.css">
+    <link rel="stylesheet" href="/assets/css/perfil.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="/assets/scripts/getListaLibros.js" defer></script>
+    <script src="/assets/scripts/nav.js" defer></script>
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-bold-straight/css/uicons-bold-straight.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-straight/css/uicons-solid-straight.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fontisto/css/fontisto.min.css">
+    
+    <link rel="icon" href="/assets/resources/logo.png" />
+    <script src="/assets/scripts/sesion.js" defer></script>
+    <script src="/assets/scripts/perfil.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/jwt-decode/build/jwt-decode.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="menu">
+            <img src="/assets/resources/logo2.png" alt="Logo">
+    
+            <!-- Botón hamburguesa -->
+            <button class="hamburger" aria-label="Menú móvil">☰</button>
+    
+            <nav>
+                <ul id="enlaces">
+                    <li><a href="/index.html">Inicio</a></li>
+                    <li><a href="/assets/page/catalogo.html">Bibloteca</a></li>
+                    <li><a href="/assets/page/login.html" id="sesion"></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="contenedor">
+        <div class="container">
+            <div class="presentacion">
+                <img id="imagenUsuario" src="/assets/resources/hatkid.gif" alt="ImagenDePerfil">
+                <div class="info">
+                    <h1 id="nombreUsuario">Nombre de usuario:</h1>
+                    <h3 id="rolUser">Rol: </h3>
+                    <div class="buttons">
+                        <button class="fav-btn">Ver guardados</button>   
+                    </div>
+                </div>
+                
+
+                
+            </div>
+            
+            <article>
+                
+                <div class="librosGuardados">
+                    
+
+                </div>
+
+            </article>
+            
+        </div>
+
+    </div>
+    
+
+    <footer>
+        <div class="pie">
+            <div class="columna">
+                <img src="/assets/resources/logo2.png" alt="">
+            </div>
+            <div class="columna">
+                <h1>Legal</h1>
+                <h3>Proteccion de datos</h3>
+                <h3>Politica de cookies</h3>
+                <h3>Terminos y condiciones</h3>
+            </div>
+        </div>
+
+        <h3 class="derechos">Derechos Reservados Alegre Leandro</h3>
+    </footer>
+
+</body>
+
+</html>

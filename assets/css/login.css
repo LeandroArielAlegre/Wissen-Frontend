@@ -1,0 +1,158 @@
+*{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    
+}
+h3{
+    color: white;
+    margin-bottom: 10px;
+    text-shadow: 2px 4px 4px rgba(0, 0, 0, 0.3);
+}
+h2{
+    color: white;
+    margin-bottom: 10px;
+    text-shadow: 2px 4px 4px rgba(0, 0, 0, 0.3);
+}
+h1{
+    font-size: 2em;
+    color: #ffffff;
+    margin-bottom: 10px;
+    text-shadow: 2px 4px 4px rgba(0, 0, 0, 0.3);
+}
+/* Estilo general del contenedor */
+.contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Para que en pantallas chicas se acomoden uno abajo del otro */
+    gap: 40px;
+    padding: 6vh 6vw;
+    background-image: url(/assets/resources/img6.png); /* poné la ruta correcta */
+    background-position: center;
+    background-size: 850px;
+    background-repeat: repeat;
+}
+.contenedorInfo {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 40px;
+    background-image: url(/assets/resources/img5.png); /* poné la ruta correcta */
+    background-position: center;
+    min-height: 55vh;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    color: white;
+    backdrop-filter: blur(4px);
+    
+   
+}
+.gif-container {
+    flex: 1;
+    text-align: left;
+}
+
+.gif {
+    max-width: 100%;
+    
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+.login {
+    flex: 1;
+    min-width: 300px;
+    
+}
+
+.login{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #483d8b;
+    border-radius: 20px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.3);
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    border-radius: 16px;
+    padding: 1.5rem;
+    color: #fff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    
+}
+
+
+.register {
+    flex: 1;
+    min-width: 300px;
+    
+}
+
+.register{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #483d8b;
+    border-radius: 20px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.3);
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    border-radius: 16px;
+    padding: 1.5rem;
+    color: #fff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 20px 0;
+    box-sizing: border-box;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    
+}
+
+/* Estilos para el botón*/
+input[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+
+/* Estilos para el botón*/
+button {
+    background-color: #d30c94;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}

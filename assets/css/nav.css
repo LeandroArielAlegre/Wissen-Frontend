@@ -1,0 +1,131 @@
+/* Header base */
+header {
+    background: linear-gradient(-45deg, #a64bf4, #a72ac8, #da5efc, #7b30c3);
+    animation: gradientBG 15s ease infinite;
+    background-size: 400% 400%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 13vh;
+    padding: 0 20px;
+}
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    25% { background-position: 50% 50%; }
+    50% { background-position: 100% 50%; }
+    75% { background-position: 50% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+/* Menú principal */
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1200px;
+    position: relative;
+}
+
+/* Logo */
+.menu img {
+    width: 120px;
+    
+}
+
+/* Botón hamburguesa */
+.hamburger {
+    display: none;
+    font-size: 32px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Navegación */
+nav {
+    display: flex;
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    list-style: none;
+    
+}
+
+nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 600;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom 0.3s ease;
+    
+}
+nav a#sesion {
+    background-color: rgb(49, 131, 232);
+    color: white;
+    padding: 8px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+nav a#sesion:hover {
+    background-color: rgb(30, 100, 190);
+    transform: scale(1.05);
+}
+
+nav a#sesionOn {
+    background-color: rgb(228, 13, 200);
+    color: white;
+    padding: 8px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+nav a#sesionOn:hover {
+    background-color: rgb(10, 108, 237);
+    transform: scale(1.05);
+}
+
+nav a:hover {
+    border-bottom: 2px solid #120c0c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 13vh;
+        right: 0;
+        background-color: blueviolet;
+        width: 100%;
+        padding: 20px 0;
+        z-index: 999;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+}

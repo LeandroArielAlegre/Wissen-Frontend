@@ -1,0 +1,44 @@
+footer{
+    background: linear-gradient(-45deg, #a64bf4, #a72ac8, #da5efc, #7b30c3);
+    animation: gradientBG 15s ease infinite;
+    background-size: 400% 400%;
+    padding: 25px;
+    text-align: center;
+}
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    25% { background-position: 50% 50%; }
+    50% { background-position: 100% 50%; }
+    75% { background-position: 50% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+.derechos{
+    margin-top: 35px;
+}
+.pie{
+    background-color: rgb(150, 67, 228);
+    background: linear-gradient(-45deg, #a259ff, #bc6ff1, #9d4edd, #7b2cbf);
+    background-size: 400% 400%;
+    animation: legalGradient 18s ease infinite;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3); /* Sombra suave */
+    border-radius: 15px; /* Opcional: esquinas redondeadas para un mejor efecto */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 90px;
+}
+@keyframes legalGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+.columna{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pie img{
+    width: 100px;
+}
